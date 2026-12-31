@@ -21,7 +21,7 @@ function Footer() {
 				</Link>
 			</nav>
 			<p className="font-mono text-muted-foreground">
-				© {new Date().getFullYear()} Beinsa Douno Bibliothek
+				© {new Date().getFullYear()} Beinsa Duno Bibliothek
 			</p>
 		</footer>
 	);

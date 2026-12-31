@@ -1,4 +1,3 @@
-Welcome to your new TanStack Start app!
 
-# Beinsa Douno Lecture Library 
+# Beinsa Duno Lecture Library 
 

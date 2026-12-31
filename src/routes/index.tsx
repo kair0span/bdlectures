@@ -7,7 +7,7 @@ const quotes = [
 		id: "liebe-1",
 		quote:
 			"Die Wahrheit spricht mit den Sonnen. Die Weisheit spricht mit den Planeten. Und die Liebe ist so nachsichtig, dass sie sogar mit den kleinsten, unbedeutendsten Wesen spricht.",
-		author: "Beinsa Douno",
+		author: "Beinsa Duno",
 		source: "Die Liebe",
 		topic: "Liebe",
 	},
@@ -15,7 +15,7 @@ const quotes = [
 		id: "liebe-2",
 		quote:
 			"Die Wahrheit spricht mit den Sonnen. Die Weisheit spricht mit den Planeten. Und die Liebe ist so nachsichtig, dass sie sogar mit den kleinsten, unbedeutendsten Wesen spricht.",
-		author: "Beinsa Douno",
+		author: "Beinsa Duno",
 		source: "Die Weisheit",
 		topic: "Weisheit",
 	},
@@ -23,7 +23,7 @@ const quotes = [
 		id: "liebe-3",
 		quote:
 			"Die Wahrheit spricht mit den Sonnen. Die Weisheit spricht mit den Planeten. Und die Liebe ist so nachsichtig, dass sie sogar mit den kleinsten, unbedeutendsten Wesen spricht.",
-		author: "Beinsa Douno",
+		author: "Beinsa Duno",
 		source: "Die Wahrheit",
 		topic: "Wahrheit",
 	},
@@ -45,10 +45,10 @@ function Home() {
 						Regelmäßig neue Vorträge
 					</Link>
 					<h1 className="inline-block bg-linear-to-r from-foreground via-primary to-primary/70 bg-clip-text text-transparent max-w-4xl text-4xl font-semibold tracking-tighter text-balance sm:text-6xl">
-						Beinsa Douno Bibliothek
+						Beinsa Duno Bibliothek
 					</h1>
 					<p className="max-w-2xl text-balance text-muted-foreground sm:text-lg">
-						Eine Biblithek mit Vorträgen von Beinsa Douno übersetzt ins Deutsche
+						Eine Biblithek mit Vorträgen von Beinsa Duno übersetzt ins Deutsche
 					</p>
 
 					<div className="flex flex-col gap-3 sm:flex-row">
